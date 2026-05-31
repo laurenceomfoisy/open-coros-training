@@ -1,0 +1,3440 @@
+[
+{
+"id": "425827615547506688",
+"name": "T1001",
+"key": "kwando_kickboxing",
+"overview": "sid_strength_kwando_kickboxing",
+"targetType": 3,
+"targetValue": 15,
+"sets": 1
+},
+{
+"id": "425827615547506689",
+"name": "T1002",
+"key": "pull_ups",
+"overview": "sid_strength_pull_ups",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425827704936513536",
+"name": "T1004",
+"key": "push_ups",
+"overview": "sid_strength_push_ups",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425827704936513537",
+"name": "T1005",
+"key": "skipping_rope",
+"overview": "sid_strength_skipping_rope",
+"targetType": 1,
+"targetValue": null,
+"sets": 4
+},
+{
+"id": "425827765602926592",
+"name": "T1006",
+"key": "sit_ups",
+"overview": "sid_strength_sit_ups",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425827765602926593",
+"name": "T1007",
+"key": "burpees",
+"overview": "sid_strength_burpees",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425827856334110720",
+"name": "T1009",
+"key": "jumping_jacks",
+"overview": "sid_strength_jumping_jacks",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425827856334110721",
+"name": "T1010",
+"key": "planks",
+"overview": "sid_strength_planks",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "425827936327876608",
+"name": "T1011",
+"key": "dumbbell_side_bends",
+"overview": "sid_strength_dumbbell_side_bends",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425828363677122561",
+"name": "T1013",
+"key": "high_knees",
+"overview": "sid_strength_high_knees",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "425828538697039872",
+"name": "T1014",
+"key": "box_jumps",
+"overview": "sid_strength_box_jumps",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425828538697039873",
+"name": "T1015",
+"key": "seated_front_press",
+"overview": "sid_strength_seated_front_press",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425828813574946816",
+"name": "T1016",
+"key": "坐姿肩上哑铃推举",
+"overview": "坐姿肩上哑铃推举",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425828813574946817",
+"name": "T1017",
+"key": "lateral_dumbbell_raise",
+"overview": "sid_strength_lateral_dumbbell_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829076910129152",
+"name": "T1018",
+"key": "front_arm_raise",
+"overview": "sid_strength_front_arm_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 3
+},
+{
+"id": "425829076910129153",
+"name": "T1019",
+"key": "upright_row",
+"overview": "sid_strength_upright_row",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829167909748736",
+"name": "T1020",
+"key": "bent_over_lateral_raise",
+"overview": "sid_strength_bent_over_lateral_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829167909748737",
+"name": "T1021",
+"key": "dumbbell_biceps_curls",
+"overview": "sid_strength_dumbbell_biceps_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829238239838208",
+"name": "T1022",
+"key": "low_pulley_biceps_curls",
+"overview": "sid_strength_low_pulley_biceps_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829238239838209",
+"name": "T1023",
+"key": "seated_dumbbell_concentration_curls",
+"overview": "sid_strength_seated_dumbbell_concentration_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829279310462976",
+"name": "T1024",
+"key": "preacher_curls",
+"overview": "sid_strength_preacher_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829279310462977",
+"name": "T1025",
+"key": "triceps_pushdowns",
+"overview": "sid_strength_triceps_pushdowns",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829341587488768",
+"name": "T1026",
+"key": "reverse_grip_tricep_pushdown",
+"overview": "sid_strength_reverse_grip_tricep_pushdown",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829341587488769",
+"name": "T1027",
+"key": "barbell_lying_tricep_extensions",
+"overview": "sid_strength_barbell_lying_tricep_extensions",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829687600791552",
+"name": "T1028",
+"key": "tricep_kickbacks",
+"overview": "sid_strength_tricep_kickbacks",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425829687600791553",
+"name": "T1029",
+"key": "seated_dumbbell_triceps_extensions",
+"overview": "sid_strength_seated_dumbbell_triceps_extensions",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830291043696641",
+"name": "T1030",
+"key": "wrist_curls",
+"overview": "sid_strength_wrist_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830760537309184",
+"name": "T1031",
+"key": "reverse_wrist_curls",
+"overview": "sid_strength_reverse_wrist_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830760537309185",
+"name": "T1032",
+"key": "hanging_leg_raise",
+"overview": "sid_strength_hanging_leg_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830845094477824",
+"name": "T1033",
+"key": "bridge",
+"overview": "sid_strength_bridge",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830845094477825",
+"name": "T1034",
+"key": "incline_leg_raise",
+"overview": "sid_strength_incline_leg_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830946563080192",
+"name": "T1035",
+"key": "upright_leg_raise",
+"overview": "sid_strength_upright_leg_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425830946563080193",
+"name": "T1036",
+"key": "machine_crunches",
+"overview": "sid_strength_machine_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831107355918336",
+"name": "T1037",
+"key": "high_pulley_crunches",
+"overview": "sid_strength_high_pulley_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831107355918337",
+"name": "T1038",
+"key": "seated_leg_raise",
+"overview": "sid_strength_seated_leg_raise",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831153795252224",
+"name": "T1039",
+"key": "trunk_rotations",
+"overview": "sid_strength_trunk_rotations",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831153795252225",
+"name": "T1040",
+"key": "oblique_v_ups",
+"overview": "sid_strength_oblique_v_ups",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831217146019840",
+"name": "T1041",
+"key": "bench_press",
+"overview": "sid_strength_bench_press",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831217146019841",
+"name": "T1042",
+"key": "incline_bench_press",
+"overview": "sid_strength_incline_bench_press",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831253653241856",
+"name": "T1043",
+"key": "decline_bench_press",
+"overview": "sid_strength_decline_bench_press",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831319419928576",
+"name": "T1044",
+"key": "incline_dumbbell_flys",
+"overview": "sid_strength_incline_dumbbell_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831319419928577",
+"name": "T1045",
+"key": "dumbbell_flys",
+"overview": "sid_strength_dumbbell_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831365053956096",
+"name": "T1046",
+"key": "low_cable_flys",
+"overview": "sid_strength_low_cable_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831365053956097",
+"name": "T1047",
+"key": "pec_deck_flys",
+"overview": "sid_strength_pec_deck_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831619262332928",
+"name": "T1048",
+"key": "standing_cable_crossover",
+"overview": "sid_strength_standing_cable_crossover",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831619262332929",
+"name": "T1049",
+"key": "dumbbell_pullover",
+"overview": "sid_strength_dumbbell_pullover",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831711335694336",
+"name": "T1050",
+"key": "barbell_pullover",
+"overview": "sid_strength_barbell_pullover",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831711335694337",
+"name": "T1051",
+"key": "parallel_bar_dips",
+"overview": "sid_strength_parallel_bar_dips",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831789450412032",
+"name": "T1052",
+"key": "seated_lat_pulldowns",
+"overview": "sid_strength_seated_lat_pulldowns",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831789450412033",
+"name": "T1053",
+"key": "seated_cable_row",
+"overview": "sid_strength_seated_cable_row",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831875618193408",
+"name": "T1054",
+"key": "barbell_row",
+"overview": "sid_strength_barbell_row",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831875618193409",
+"name": "T1055",
+"key": "dumbbell_row",
+"overview": "sid_strength_dumbbell_row",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831933868687360",
+"name": "T1056",
+"key": "machine_hyperextention",
+"overview": "sid_strength_machine_hyperextention",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831933868687361",
+"name": "T1057",
+"key": "back_extensions",
+"overview": "sid_strength_back_extensions",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831979771150336",
+"name": "T1058",
+"key": "dumbbell_shrugs",
+"overview": "sid_strength_dumbbell_shrugs",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425831979771150337",
+"name": "T1059",
+"key": "barbell_shrugs",
+"overview": "sid_strength_barbell_shrugs",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832054396207104",
+"name": "T1060",
+"key": "step_up_jumps",
+"overview": "sid_strength_step_up_jumps",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832054396207105",
+"name": "T1061",
+"key": "squats",
+"overview": "sid_strength_squats",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832124457861120",
+"name": "T1063",
+"key": "cable_glute_kickbacks",
+"overview": "sid_strength_cable_glute_kickbacks",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832124457861121",
+"name": "T1064",
+"key": "dumbbell_lunges",
+"overview": "sid_strength_dumbbell_lunges",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832210088771584",
+"name": "T1065",
+"key": "incline_leg_press",
+"overview": "sid_strength_incline_leg_press",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832210088771585",
+"name": "T1066",
+"key": "leg_extensions",
+"overview": "sid_strength_leg_extensions",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832295182811136",
+"name": "T1067",
+"key": "deadlifts",
+"overview": "sid_strength_deadlifts",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832295182811137",
+"name": "T1068",
+"key": "t_bar_rows",
+"overview": "sid_strength_t_bar_rows",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832417320943616",
+"name": "T1069",
+"key": "lying_leg_curls",
+"overview": "sid_strength_lying_leg_curls",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832417320943617",
+"name": "T1070",
+"key": "standing_calf_raises",
+"overview": "sid_strength_standing_calf_raises",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832708036542464",
+"name": "T1071",
+"key": "press_the_neck_forward",
+"overview": "sid_strength_press_the_neck_forward",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832708036542465",
+"name": "T1072",
+"key": "lying_face_down_plate_neck_resistance",
+"overview": "sid_strength_lying_face_down_plate_neck_resistance",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832782930034688",
+"name": "T1073",
+"key": "lying_face_up_plate_neck_resistance",
+"overview": "sid_strength_lying_face_up_plate_neck_resistance",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832782930034689",
+"name": "T1074",
+"key": "seated_head_harness_neck_resistance",
+"overview": "sid_strength_seated_head_harness_neck_resistance",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832906678779904",
+"name": "T1075",
+"key": "neck_bridge_prone",
+"overview": "sid_strength_neck_bridge_prone",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425832906678779905",
+"name": "T1076",
+"key": "bicycle_crunches",
+"overview": "sid_strength_bicycle_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844691263733760",
+"name": "T1077",
+"key": "face_down_jumping_jacks",
+"overview": "sid_strength_face_down_jumping_jacks",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844691263733761",
+"name": "T1078",
+"key": "squat_jumps",
+"overview": "sid_strength_squat_jumps",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844786826756096",
+"name": "T1079",
+"key": "mountain_climbers",
+"overview": "sid_strength_mountain_climbers",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "425844786826756097",
+"name": "T1080",
+"key": "battle_ropes",
+"overview": "sid_strength_battle_ropes",
+"targetType": 2,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "425844868968005632",
+"name": "T1081",
+"key": "trx_suspended_crunches",
+"overview": "sid_strength_trx_suspended_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844868968005633",
+"name": "T1082",
+"key": "trx_suspended_chest_flys",
+"overview": "sid_strength_trx_suspended_chest_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844957820141568",
+"name": "T1083",
+"key": "trx_suspended_back_flys",
+"overview": "sid_strength_trx_suspended_back_flys",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425844957820141569",
+"name": "T1084",
+"key": "trx_suspended_leg_curl",
+"overview": "sid_strength_trx_suspended_leg_curl",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845051235680256",
+"name": "T1085",
+"key": "trx_suspended_biceps_curl",
+"overview": "sid_strength_trx_suspended_biceps_curl",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845051235680257",
+"name": "T1086",
+"key": "trx_suspended_split_squat",
+"overview": "sid_strength_trx_suspended_split_squat",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845193238036480",
+"name": "T1087",
+"key": "trx_suspended_abdominal_fallout",
+"overview": "sid_strength_trx_suspended_abdominal_fallout",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845193238036481",
+"name": "T1088",
+"key": "exercise_ball_crunches",
+"overview": "sid_strength_exercise_ball_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845295243509760",
+"name": "T1089",
+"key": "exercise_ball_pull_in",
+"overview": "sid_strength_exercise_ball_pull_in",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845295243509761",
+"name": "T1090",
+"key": "exercise_ball_bridges",
+"overview": "sid_strength_exercise_ball_bridges",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845414965723136",
+"name": "T1091",
+"key": "exercise_ball_hyperextensions",
+"overview": "sid_strength_exercise_ball_hyperextensions",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845414965723137",
+"name": "T1092",
+"key": "crunch_legs_on_exercise_ball",
+"overview": "sid_strength_crunch_legs_on_exercise_ball",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845544351612928",
+"name": "T1093",
+"key": "supine_overhead_ball_throw",
+"overview": "sid_strength_supine_overhead_ball_throw",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845544351612929",
+"name": "T1094",
+"key": "supine_chest_ball_throw",
+"overview": "sid_strength_supine_chest_ball_throw",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845691454242816",
+"name": "T1095",
+"key": "backward_ball_throw",
+"overview": "sid_strength_backward_ball_throw",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845691454242817",
+"name": "T1096",
+"key": "standing_overhead_ball_throw",
+"overview": "sid_strength_standing_overhead_ball_throw",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845766884605952",
+"name": "T1097",
+"key": "overhead_ball_slam",
+"overview": "sid_strength_overhead_ball_slam",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845766884605953",
+"name": "T1098",
+"key": "medicine_ball_push_ups",
+"overview": "sid_strength_medicine_ball_push_ups",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845853857693696",
+"name": "T1099",
+"key": "bosu_ball_squats",
+"overview": "sid_strength_bosu_ball_squats",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845853857693697",
+"name": "T1100",
+"key": "bosu_ball_push_ups",
+"overview": "sid_strength_bosu_ball_push_ups",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845955863166976",
+"name": "T1101",
+"key": "bosu_ball_crunches",
+"overview": "sid_strength_bosu_ball_crunches",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425845955863166977",
+"name": "T1103",
+"key": "lateral_band_walks",
+"overview": "sid_strength_lateral_band_walks",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846071290413057",
+"name": "T1104",
+"key": "chest_flys_with_bands",
+"overview": "sid_strength_chest_flys_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846214098075648",
+"name": "T1105",
+"key": "bench_press_with_bands",
+"overview": "sid_strength_bench_press_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846214098075649",
+"name": "T1107",
+"key": "lateral_raises_with_bands",
+"overview": "sid_strength_lateral_raises_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846351000158208",
+"name": "T1108",
+"key": "front_raises_with_bands",
+"overview": "sid_strength_front_raises_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846351000158209",
+"name": "T1109",
+"key": "biceps_curls_with_bands",
+"overview": "sid_strength_biceps_curls_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846497029046272",
+"name": "T1110",
+"key": "deadlifts_with_bands",
+"overview": "sid_strength_deadlifts_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846578901860352",
+"name": "T1112",
+"key": "thigh_abductor",
+"overview": "sid_strength_thigh_abductor",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846578901860353",
+"name": "T1113",
+"key": "prone_hip_circles",
+"overview": "sid_strength_prone_hip_circles",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846666680254464",
+"name": "T1114",
+"key": "hip_adductions_with_bands",
+"overview": "sid_strength_hip_adductions_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846666680254465",
+"name": "T1115",
+"key": "thigh_adductor",
+"overview": "sid_strength_thigh_adductor",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846739694698496",
+"name": "T1116",
+"key": "standing_side_leg_raises",
+"overview": "sid_strength_standing_side_leg_raises",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425846739694698497",
+"name": "T1117",
+"key": "power_squats",
+"overview": "sid_strength_power_squats",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425867974013009920",
+"name": "T1106",
+"key": "reverse_flys_with_bands",
+"overview": "sid_strength_reverse_flys_with_bands",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "425898928110747648",
+"name": "T1120",
+"key": "warm_up",
+"overview": "sid_strength_warm_up",
+"targetType": 2,
+"targetValue": 300,
+"sets": 1
+},
+{
+"id": "425898928110747649",
+"name": "T1121",
+"key": "training",
+"overview": "sid_strength_training",
+"targetType": 3,
+"targetValue": 15,
+"sets": 1
+},
+{
+"id": "425898949585584128",
+"name": "T1122",
+"key": "cool_down",
+"overview": "sid_strength_cool_down",
+"targetType": 2,
+"targetValue": 300,
+"sets": 1
+},
+{
+"id": "426611709340467200",
+"name": "T1143",
+"key": "side_bridge_wing_arm_and_swing_leg",
+"overview": "sid_strength_side_bridge_wing_arm_and_swing_leg",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426611709340467201",
+"name": "T1141",
+"key": "lie_on_one_leg_supine_hip_and_knee",
+"overview": "sid_strength_lie_on_one_leg_supine_hip_and_knee",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426612348485287936",
+"name": "T1144",
+"key": "one_leg_deadlifts_and_knee_lifting",
+"overview": "sid_strength_one_leg_deadlifts_and_knee_lifting",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426612348485287937",
+"name": "T1138",
+"key": "lunge_leg_lifts",
+"overview": "sid_strength_lunge_leg_lifts",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426612419889119232",
+"name": "T1139",
+"key": "lunge_and_jump_forward",
+"overview": "sid_strength_lunge_and_jump_forward",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426612419889119233",
+"name": "T1126",
+"key": "swing_your_arms_quickly_in_place",
+"overview": "sid_strength_swing_your_arms_quickly_in_place",
+"targetType": 2,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426612482166145025",
+"name": "T1127",
+"key": "trot_quickly_in_place",
+"overview": "sid_strength_trot_quickly_in_place",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617375744507904",
+"name": "T1128",
+"key": "hands_on_the_wall_and_high_knees",
+"overview": "sid_strength_hands_on_the_wall_and_high_knees",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617375744507905",
+"name": "T1129",
+"key": "fast_small_amplitude_wheel_run",
+"overview": "sid_strength_fast_small_amplitude_wheel_run",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617582708244480",
+"name": "T1130",
+"key": "back_leg_kick_run",
+"overview": "sid_strength_back_leg_kick_run",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617582708244481",
+"name": "T1131",
+"key": "run_fast_frequency_at_a_fast_pace",
+"overview": "sid_strength_run_fast_frequency_at_a_fast_pace",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617687129636864",
+"name": "T1132",
+"key": "lie_on_your_back_a_hip",
+"overview": "sid_strength_lie_on_your_back_a_hip",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426617687129636865",
+"name": "T1133",
+"key": "unilateral_supine_buttocks_lift_hip_lif",
+"overview": "sid_strength_unilateral_supine_buttocks_lift_hip_lif",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426617763902177280",
+"name": "T1134",
+"key": "push_to_run_after",
+"overview": "sid_strength_push_to_run_after",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617763902177281",
+"name": "T1135",
+"key": "the_wheels_run",
+"overview": "sid_strength_the_wheels_run",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426617884429697024",
+"name": "T1136",
+"key": "jumping_lunges",
+"overview": "sid_strength_jumping_lunges",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426617884429697025",
+"name": "T1137",
+"key": "lunge_with_your_knees_up",
+"overview": "sid_strength_lunge_with_your_knees_up",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618096225271808",
+"name": "T1142",
+"key": "lie_on_and_high_knees",
+"overview": "sid_strength_lie_on_and_high_knees",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "426618096225271809",
+"name": "T1145",
+"key": "trunk_rotations",
+"overview": "sid_strength_trunk_rotations",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618280103559168",
+"name": "T1146",
+"key": "lie_on_your_back_alternately_touching_y",
+"overview": "sid_strength_lie_on_your_back_alternately_touching_y",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618280103559169",
+"name": "T1147",
+"key": "sitting_scissors_kick",
+"overview": "sid_strength_sitting_scissors_kick",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618346407116800",
+"name": "T1148",
+"key": "plank_push_up",
+"overview": "sid_strength_plank_push_up",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618346407116801",
+"name": "T1149",
+"key": "crunch",
+"overview": "sid_strength_crunch",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618429085237248",
+"name": "T1150",
+"key": "bird_dog_type",
+"overview": "sid_strength_bird_dog_type",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426618429085237249",
+"name": "T1151",
+"key": "kneeling_position_and_do_the_top_hip",
+"overview": "sid_strength_kneeling_position_and_do_the_top_hip",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426619172651450368",
+"name": "T1152",
+"key": "lunge_down",
+"overview": "sid_strength_lunge_down",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426619172651450369",
+"name": "T1153",
+"key": "lunge_sideways_from_hip_to_hip",
+"overview": "sid_strength_lunge_sideways_from_hip_to_hip",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426619291299921920",
+"name": "T1154",
+"key": "lunge_up_with_a_heavy_bow",
+"overview": "sid_strength_lunge_up_with_a_heavy_bow",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426619291299921921",
+"name": "T1155",
+"key": "standing_leg_lifts",
+"overview": "sid_strength_standing_leg_lifts",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426799976279097345",
+"name": "T1156",
+"key": "windshield_wiper",
+"overview": "sid_strength_windshield_wiper",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801107466108929",
+"name": "T1157",
+"key": "power_point",
+"overview": "sid_strength_power_point",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801304229298176",
+"name": "T1158",
+"key": "super_push_up",
+"overview": "sid_strength_super_push_up",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801355232034817",
+"name": "T1159",
+"key": "leg_raise_toe_to_bar",
+"overview": "sid_strength_leg_raise_toe_to_bar",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801473612070912",
+"name": "T1160",
+"key": "single_leg_bridge",
+"overview": "sid_strength_single_leg_bridge",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801473612070913",
+"name": "T1162",
+"key": "side_plank_rotation",
+"overview": "sid_strength_side_plank_rotation",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801647558246400",
+"name": "T1163",
+"key": "turkish_get_up",
+"overview": "sid_strength_turkish_get_up",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801647558246401",
+"name": "T1164",
+"key": "split_bench_squat",
+"overview": "sid_strength_split_bench_squat",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801716814594048",
+"name": "T1165",
+"key": "dips",
+"overview": "sid_strength_dips",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801716814594049",
+"name": "T1166",
+"key": "box_step_ups",
+"overview": "sid_strength_box_step_ups",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801851300757504",
+"name": "T1167",
+"key": "single_leg_squats",
+"overview": "sid_strength_single_leg_squats",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801851300757505",
+"name": "T1168",
+"key": "handstands",
+"overview": "sid_strength_handstands",
+"targetType": 2,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426801973975760896",
+"name": "T1169",
+"key": "incline_walking",
+"overview": "sid_strength_incline_walking",
+"targetType": 2,
+"targetValue": 120,
+"sets": 4
+},
+{
+"id": "426801973975760897",
+"name": "T1170",
+"key": "incline_walking",
+"overview": "sid_strength_incline_walking",
+"targetType": 2,
+"targetValue": 120,
+"sets": 1
+},
+{
+"id": "426805109570322432",
+"name": "T1161",
+"key": "sid_other_the_L_sit",
+"overview": "sid_other_the_L_sit",
+"targetType": 3,
+"targetValue": 5,
+"sets": 4
+},
+{
+"id": "426842174601216000",
+"name": "T1123",
+"key": "rest",
+"overview": "sid_strength_rest",
+"targetType": 2,
+"targetValue": 240,
+"sets": 1
+},
+{
+"id": "426939549294444544",
+"name": "T1171",
+"key": "hanging_windshield_wiper",
+"overview": "sid_strength_hanging_windshield_wiper",
+"targetType": 2,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426939549294444545",
+"name": "T1173",
+"key": "lower_oblique_load_roll",
+"overview": "sid_strength_lower_oblique_load_roll",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426939619892969472",
+"name": "T1174",
+"key": "ski_step",
+"overview": "sid_strength_ski_step",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "426939619892969473",
+"name": "T1175",
+"key": "back_and_forth_step",
+"overview": "sid_strength_back_and_forth_step",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427312905701212160",
+"name": "T1176",
+"key": "snatches",
+"overview": "sid_strength_snatches",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427312956167077888",
+"name": "T1177",
+"key": "one_arm_kettlebell_swings",
+"overview": "sid_strength_one_arm_kettlebell_swings",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427312999116750848",
+"name": "T1178",
+"key": "two_arm_kettlebell_swings",
+"overview": "sid_strength_two_arm_kettlebell_swings",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427312999116750849",
+"name": "T1179",
+"key": "one_arm_kettlebell_military_press_to_the_side",
+"overview": "sid_strength_one_arm_kettlebell_military_press_to_the_side",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427313124207673344",
+"name": "T1180",
+"key": "kettlebell_windmill",
+"overview": "sid_strength_kettlebell_windmill",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "427313124207673345",
+"name": "T1181",
+"key": "j_lo_s",
+"overview": "sid_strength_j_lo_s",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "428453191601012736",
+"name": "T1182",
+"key": "crawl_on_the_ground",
+"overview": "sid_strength_crawl_on_the_ground",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453257099264000",
+"name": "T1183",
+"key": "lean_over_and_touch_your_shoulders_alte",
+"overview": "sid_strength_lean_over_and_touch_your_shoulders_alte",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453257099264001",
+"name": "T1184",
+"key": "kneeling_push_ups",
+"overview": "sid_strength_kneeling_push_ups",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453358030995457",
+"name": "T1185",
+"key": "side_plank",
+"overview": "sid_strength_side_plank",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "428453454399324160",
+"name": "T1186",
+"key": "archer",
+"overview": "sid_strength_archer",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453501107093504",
+"name": "T1187",
+"key": "single_leg_deadlift",
+"overview": "sid_strength_single_leg_deadlift",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453501107093505",
+"name": "T1188",
+"key": "curtsey_squat",
+"overview": "sid_strength_curtsey_squat",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453781890580480",
+"name": "T1189",
+"key": "stretch_strap_squat",
+"overview": "sid_strength_stretch_strap_squat",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453781890580481",
+"name": "T1190",
+"key": "lunge_with_elastic_band",
+"overview": "sid_strength_lunge_with_elastic_band",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453875574554624",
+"name": "T1191",
+"key": "stretch_tape_squats_sideways",
+"overview": "sid_strength_stretch_tape_squats_sideways",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453875574554625",
+"name": "T1192",
+"key": "elastic_band_plate_pull_down",
+"overview": "sid_strength_elastic_band_plate_pull_down",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428453943488724992",
+"name": "T1193",
+"key": "stretch_strap_bicycle_on_your_back",
+"overview": "sid_strength_stretch_strap_bicycle_on_your_back",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "428454004155138048",
+"name": "T1194",
+"key": "elastic_band_bends_hip_and_pulls_back",
+"overview": "sid_strength_elastic_band_bends_hip_and_pulls_back",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454004155138049",
+"name": "T1195",
+"key": "stretch_tape_squat_pull_back",
+"overview": "sid_strength_stretch_tape_squat_pull_back",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454108039659520",
+"name": "T1196",
+"key": "stretch_with_lunge_to_lift_knees",
+"overview": "sid_strength_stretch_with_lunge_to_lift_knees",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454108039659521",
+"name": "T1197",
+"key": "elastic_belt_swallow_balance",
+"overview": "sid_strength_elastic_belt_swallow_balance",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454169779814400",
+"name": "T1198",
+"key": "the_elastic_band_bends_the_hip_and_pres",
+"overview": "sid_strength_the_elastic_band_bends_the_hip_and_pres",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454169779814401",
+"name": "T1200",
+"key": "bounce_a_boat",
+"overview": "sid_strength_bounce_a_boat",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428454245747048448",
+"name": "T1201",
+"key": "bounce_a_boat_with_a_lunge",
+"overview": "sid_strength_bounce_a_boat_with_a_lunge",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "428472496405266432",
+"name": "T1199",
+"key": "spring_with_lunge_quick_punch",
+"overview": "sid_strength_spring_with_lunge_quick_punch",
+"targetType": 3,
+"targetValue": 15,
+"sets": 4
+},
+{
+"id": "428907799930650624",
+"name": "T1202",
+"key": "open_hand_grip",
+"overview": "sid_strength_open_hand_grip",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "428907799930650625",
+"name": "T1203",
+"key": "half_crimp",
+"overview": "sid_strength_half_crimp",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "428907861402370048",
+"name": "T1204",
+"key": "slope_hang",
+"overview": "sid_strength_slope_hang",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "428907861402370049",
+"name": "T1205",
+"key": "hang_with_90_degree_elbow",
+"overview": "sid_strength_hang_with_90_degree_elbow",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "428907893077753856",
+"name": "T1206",
+"key": "hang_with_135_degree_elbow",
+"overview": "sid_strength_hang_with_135_degree_elbow",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "430536120548376576",
+"name": "T1207",
+"key": "indoor_rower",
+"overview": "sid_strength_indoor_rower",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469611019719852032",
+"name": "T1215",
+"key": "back_stretch",
+"overview": "sid_strength_back_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646463400591360",
+"name": "T1211",
+"key": "v_sit_hold",
+"overview": "sid_strength_v_sit_hold",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646500713119744",
+"name": "T1212",
+"key": "a_skips",
+"overview": "sid_strength_a_skips",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646538830954496",
+"name": "T1213",
+"key": "b_skips",
+"overview": "sid_strength_b_skips",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646562721710080",
+"name": "T1214",
+"key": "c_skips",
+"overview": "sid_strength_c_skips",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646593323352064",
+"name": "T1216",
+"key": "side_plank_with_leg_raise",
+"overview": "sid_strength_side_plank_with_leg_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646614529753088",
+"name": "T1217",
+"key": "lateral_squats_or_side_squats",
+"overview": "sid_strength_lateral_squats_or_side_squats",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646637078331392",
+"name": "T1218",
+"key": "single_leg_high_knee_jump",
+"overview": "sid_strength_single_leg_high_knee_jump",
+"targetType": 3,
+"targetValue": 10,
+"sets": 4
+},
+{
+"id": "469646654258200576",
+"name": "T1219",
+"key": "single_leg_hip_bridge",
+"overview": "sid_strength_single_leg_hip_bridge",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646673317117952",
+"name": "T1220",
+"key": "handstand_push_up",
+"overview": "sid_strength_handstand_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646689423245312",
+"name": "T1221",
+"key": "inverse_nordic_curl",
+"overview": "sid_strength_inverse_nordic_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646704455630848",
+"name": "T1222",
+"key": "leg_swing_front_and_back",
+"overview": "sid_strength_leg_swing_front_and_back",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646741768159232",
+"name": "T1223",
+"key": "prone_cobra",
+"overview": "sid_strength_prone_cobra",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646755995238400",
+"name": "T1224",
+"key": "lunge_pulls",
+"overview": "sid_strength_lunge_pulls",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646772906672129",
+"name": "T1225",
+"key": "walking_lunges",
+"overview": "sid_strength_walking_lunges",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646786060009472",
+"name": "T1226",
+"key": "reverse_lunge",
+"overview": "sid_strength_reverse_lunge",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646802703007744",
+"name": "T1227",
+"key": "clapping_push_up",
+"overview": "sid_strength_clapping_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646818809135104",
+"name": "T1228",
+"key": "shoulder_stretch",
+"overview": "sid_strength_shoulder_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646833841520640",
+"name": "T1229",
+"key": "glute_bridge_hold",
+"overview": "sid_strength_glute_bridge_hold",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646852095131648",
+"name": "T1230",
+"key": "saw_plank",
+"overview": "sid_strength_saw_plank",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646870080307200",
+"name": "T1231",
+"key": "wall_sit",
+"overview": "sid_strength_wall_sit",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646894239498240",
+"name": "T1232",
+"key": "wide_grip_push_up",
+"overview": "sid_strength_wide_grip_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469646908198141952",
+"name": "T1233",
+"key": "donkey_kicks",
+"overview": "sid_strength_donkey_kicks",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646932625768448",
+"name": "T1234",
+"key": "cat_cow_stretch",
+"overview": "sid_strength_cat_cow_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469646951147814912",
+"name": "T1235",
+"key": "pike_push_up",
+"overview": "sid_strength_pike_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654210179416064",
+"name": "T1236",
+"key": "straight_leg_run_or_bounding",
+"overview": "sid_strength_straight_leg_run_or_bounding",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654238902009856",
+"name": "T1237",
+"key": "offset_push_up",
+"overview": "sid_strength_offset_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654253934395392",
+"name": "T1238",
+"key": "plank_with_lateral_movement",
+"overview": "sid_strength_plank_with_lateral_movement",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654275140796416",
+"name": "T1239",
+"key": "plank_with_rotation",
+"overview": "sid_strength_plank_with_rotation",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654288294133760",
+"name": "T1240",
+"key": "frog_pose",
+"overview": "sid_strength_frog_pose",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654301715906560",
+"name": "T1241",
+"key": "incline_push_up",
+"overview": "sid_strength_incline_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654315137679360",
+"name": "T1242",
+"key": "fingertip_push_up",
+"overview": "sid_strength_fingertip_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654335807209472",
+"name": "T1243",
+"key": "dead_bug",
+"overview": "sid_strength_dead_bug",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654349765853184",
+"name": "T1244",
+"key": "glute_stretch",
+"overview": "sid_strength_glute_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654366408851456",
+"name": "T1245",
+"key": "decline_push_up",
+"overview": "sid_strength_decline_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654375535656960",
+"name": "T1246",
+"key": "calf_stretch",
+"overview": "sid_strength_calf_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654402916073472",
+"name": "T1247",
+"key": "chest_stretch",
+"overview": "sid_strength_chest_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654431907102720",
+"name": "T1248",
+"key": "thoracic_spine_rotation",
+"overview": "sid_strength_thoracic_spine_rotation",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654452845068288",
+"name": "T1249",
+"key": "bird_dog_balance",
+"overview": "sid_strength_bird_dog_balance",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654468145889280",
+"name": "T1250",
+"key": "supine_oblique_wood_chop",
+"overview": "sid_strength_supine_oblique_wood_chop",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654482641403904",
+"name": "T1251",
+"key": "supine_cobra",
+"overview": "sid_strength_supine_cobra",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654494720999424",
+"name": "T1252",
+"key": "supine_knee_tucks",
+"overview": "sid_strength_supine_knee_tucks",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654507874336768",
+"name": "T1253",
+"key": "close_grip_push_up",
+"overview": "sid_strength_close_grip_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654526664818688",
+"name": "T1254",
+"key": "standing_forward_bend",
+"overview": "sid_strength_standing_forward_bend",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654538475978752",
+"name": "T1255",
+"key": "standing_hamstring_curl",
+"overview": "sid_strength_standing_hamstring_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654549750267904",
+"name": "T1256",
+"key": "quadriceps_stretch",
+"overview": "sid_strength_quadriceps_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654586257489920",
+"name": "T1257",
+"key": "standing_knee_to_elbow",
+"overview": "sid_strength_standing_knee_to_elbow",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654622496276480",
+"name": "T1258",
+"key": "lucky_cat",
+"overview": "sid_strength_lucky_cat",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654638870839296",
+"name": "T1259",
+"key": "plank_jacks_2",
+"overview": "sid_strength_plank_jacks_2",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654652561047552",
+"name": "T1260",
+"key": "straight_leg_hops",
+"overview": "sid_strength_straight_leg_hops",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654665714384896",
+"name": "T1261",
+"key": "diamond_push_up",
+"overview": "sid_strength_diamond_push_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654754566520832",
+"name": "T1262",
+"key": "greatest_stretch",
+"overview": "sid_strength_greatest_stretch",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469654771477954560",
+"name": "T1263",
+"key": "lateral_leg_swings",
+"overview": "sid_strength_lateral_leg_swings",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654782215372800",
+"name": "T1264",
+"key": "bicep_stretch",
+"overview": "sid_strength_bicep_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654791879049216",
+"name": "T1265",
+"key": "tricep_stretch",
+"overview": "sid_strength_tricep_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654801542725632",
+"name": "T1266",
+"key": "hamstring_stretch",
+"overview": "sid_strength_hamstring_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654812548579328",
+"name": "T1267",
+"key": "inner_thigh_stretch",
+"overview": "sid_strength_inner_thigh_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654825701916672",
+"name": "T1268",
+"key": "outer_thigh_stretch",
+"overview": "sid_strength_outer_thigh_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654842881785856",
+"name": "T1269",
+"key": "knee_hug",
+"overview": "sid_strength_knee_hug",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654860598525952",
+"name": "T1270",
+"key": "dynamic_stretch_crossbody_calf_hug",
+"overview": "sid_strength_dynamic_stretch_crossbody_calf_hug",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654879389007872",
+"name": "T1271",
+"key": "dynamic_stretch_quad_stretch_with_reach",
+"overview": "sid_strength_dynamic_stretch_quad_stretch_with_reach",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654912138133504",
+"name": "T1272",
+"key": "dynamic_stretch_toe_touch_sweep",
+"overview": "sid_strength_dynamic_stretch_toe_touch_sweep",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654926633648128",
+"name": "T1273",
+"key": "single_leg_hops",
+"overview": "sid_strength_single_leg_hops",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654938176372736",
+"name": "T1274",
+"key": "lunge_stretch",
+"overview": "sid_strength_lunge_stretch",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469654960724951040",
+"name": "T1275",
+"key": "single_leg_calf_raise",
+"overview": "sid_strength_single_leg_calf_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654977636384768",
+"name": "T1276",
+"key": "prone_as",
+"overview": "sid_strength_prone_as",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469654989984415744",
+"name": "T1277",
+"key": "prone_is",
+"overview": "sid_strength_prone_is",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655003674624000",
+"name": "T1278",
+"key": "prone_ys",
+"overview": "sid_strength_prone_ys",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655016022654976",
+"name": "T1279",
+"key": "prone_ts",
+"overview": "sid_strength_prone_ts",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655035081572352",
+"name": "T1280",
+"key": "prone_ws",
+"overview": "sid_strength_prone_ws",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655109169758208",
+"name": "T1281",
+"key": "ez_bar_curl",
+"overview": "sid_strength_ez_bar_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655124202143744",
+"name": "T1282",
+"key": "front_squat",
+"overview": "sid_strength_front_squat",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655139771400192",
+"name": "T1283",
+"key": "barbell_front_raise",
+"overview": "sid_strength_barbell_front_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655157756575744",
+"name": "T1284",
+"key": "barbell_good_morning",
+"overview": "sid_strength_barbell_good_morning",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655178157670400",
+"name": "T1285",
+"key": "power_clean",
+"overview": "sid_strength_power_clean",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655194532233216",
+"name": "T1286",
+"key": "behind_the_neck_press",
+"overview": "sid_strength_behind_the_neck_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655210101489664",
+"name": "T1287",
+"key": "romanian_deadlift",
+"overview": "sid_strength_romanian_deadlift",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655226744487936",
+"name": "T1288",
+"key": "military_press",
+"overview": "sid_strength_military_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655241508438016",
+"name": "T1289",
+"key": "hip_thrust",
+"overview": "sid_strength_hip_thrust",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655258956742656",
+"name": "T1290",
+"key": "sumo_deadlift",
+"overview": "sid_strength_sumo_deadlift",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655274794434560",
+"name": "T1291",
+"key": "box_squat",
+"overview": "sid_strength_box_squat",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655288484642816",
+"name": "T1292",
+"key": "zercher_squat",
+"overview": "sid_strength_zercher_squat",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655300564238336",
+"name": "T1293",
+"key": "close_grip_bench_press",
+"overview": "sid_strength_close_grip_bench_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655322039074823",
+"name": "T1294",
+"key": "barbell_stiff_leg_deadlift",
+"overview": "sid_strength_barbell_stiff_leg_deadlift",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655339487379456",
+"name": "T1295",
+"key": "sumo_squat",
+"overview": "sid_strength_sumo_squat",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469655368209973248",
+"name": "T1296",
+"key": "step_ups",
+"overview": "sid_strength_step_ups",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469655398274744320",
+"name": "T1316",
+"key": "floor_press",
+"overview": "sid_strength_floor_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656005475745792",
+"name": "T1297",
+"key": "arnold_press",
+"overview": "sid_strength_arnold_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656026145275904",
+"name": "T1298",
+"key": "reverse_curl",
+"overview": "sid_strength_reverse_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656038224871424",
+"name": "T1299",
+"key": "plank_row",
+"overview": "sid_strength_plank_row",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656056210046976",
+"name": "T1300",
+"key": "weighted_jump_squats",
+"overview": "sid_strength_weighted_jump_squats",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469656067215900672",
+"name": "T1301",
+"key": "goblet_squat",
+"overview": "sid_strength_goblet_squat",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656087885430784",
+"name": "T1302",
+"key": "dumbbell_bench_press",
+"overview": "sid_strength_dumbbell_bench_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656102649380864",
+"name": "T1303",
+"key": "incline_dumbbell_bench_press",
+"overview": "sid_strength_incline_dumbbell_bench_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656122513604608",
+"name": "T1304",
+"key": "decline_dumbbell_bench_press",
+"overview": "sid_strength_decline_dumbbell_bench_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656136203812864",
+"name": "T1305",
+"key": "dumbbell_romanian_deadlift",
+"overview": "sid_strength_dumbbell_romanian_deadlift",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656148551843840",
+"name": "T1306",
+"key": "close_grip_dumbbell_bench_press",
+"overview": "sid_strength_close_grip_dumbbell_bench_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656172442599424",
+"name": "T1307",
+"key": "dumbbell_snatch",
+"overview": "sid_strength_dumbbell_snatch",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469656205728595968",
+"name": "T1315",
+"key": "single_leg_shoulder_press",
+"overview": "sid_strength_single_leg_shoulder_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656221029416960",
+"name": "T1308",
+"key": "hammer_curl",
+"overview": "sid_strength_hammer_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656247604527104",
+"name": "T1309",
+"key": "one_arm_dumbbell_row",
+"overview": "sid_strength_one_arm_dumbbell_row",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656277400862720",
+"name": "T1392",
+"key": "single_arm_overhead_farmers_walk",
+"overview": "sid_strength_single_arm_overhead_farmers_walk",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469656430677508096",
+"name": "T1310",
+"key": "farmers_walk",
+"overview": "sid_strength_farmers_walk",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469656446783635458",
+"name": "T1311",
+"key": "weighted_hanging_leg_raise",
+"overview": "sid_strength_weighted_hanging_leg_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656481680244736",
+"name": "T1312",
+"key": "dumbbell_good_morning",
+"overview": "sid_strength_dumbbell_good_morning",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656494028275712",
+"name": "T1313",
+"key": "seated_calf_raise",
+"overview": "sid_strength_seated_calf_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656537514819584",
+"name": "T1314",
+"key": "dumbbell_thruster",
+"overview": "sid_strength_dumbbell_thruster",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656606502731776",
+"name": "T1317",
+"key": "clamshell",
+"overview": "sid_strength_clamshell",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656618045456384",
+"name": "T1318",
+"key": "seated_resistance_band_tibialis_raise",
+"overview": "sid_strength_seated_resistance_band_tibialis_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656683275272192",
+"name": "T1319",
+"key": "banded_kneeling_hip_extensions",
+"overview": "sid_strength_banded_kneeling_hip_extensions",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656698039222272",
+"name": "T1320",
+"key": "banded_shoulder_external_rotation",
+"overview": "sid_strength_banded_shoulder_external_rotation",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656710118817792",
+"name": "T1321",
+"key": "banded_hip_abduction",
+"overview": "sid_strength_banded_hip_abduction",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656729714606080",
+"name": "T1322",
+"key": "banded_hip_flexion",
+"overview": "sid_strength_banded_hip_flexion",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656748505088001",
+"name": "T1323",
+"key": "banded_hip_extension",
+"overview": "sid_strength_banded_hip_extension",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656771322101760",
+"name": "T1324",
+"key": "banded_press",
+"overview": "sid_strength_banded_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656796286599168",
+"name": "T1325",
+"key": "lying_leg_curls_with_resistance_band",
+"overview": "sid_strength_lying_leg_curls_with_resistance_band",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656863395463168",
+"name": "T1326",
+"key": "banded_ankle_inversion",
+"overview": "sid_strength_banded_ankle_inversion",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656876280365065",
+"name": "T1327",
+"key": "banded_ankle_eversion",
+"overview": "sid_strength_banded_ankle_eversion",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469656911445409792",
+"name": "T1328",
+"key": "barbell_plate_halo",
+"overview": "sid_strength_barbell_plate_halo",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657672728363008",
+"name": "T1329",
+"key": "single_arm_scap_pulls",
+"overview": "sid_strength_single_arm_scap_pulls",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657704135311360",
+"name": "T1330",
+"key": "archer_pull_up",
+"overview": "sid_strength_archer_pull_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657718899261440",
+"name": "T1331",
+"key": "reverse_hack_squat",
+"overview": "sid_strength_reverse_hack_squat",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657753795870720",
+"name": "T1332",
+"key": "hack_squat_good_morning",
+"overview": "sid_strength_hack_squat_good_morning",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657777149755392",
+"name": "T1333",
+"key": "scapular_pull_up",
+"overview": "sid_strength_scapular_pull_up",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657795671801856",
+"name": "T1334",
+"key": "lateral_raise_machine",
+"overview": "sid_strength_lateral_raise_machine",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657805872349184",
+"name": "T1335",
+"key": "bicep_curl_machine",
+"overview": "sid_strength_bicep_curl_machine",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657821173170176",
+"name": "T1336",
+"key": "machine_reverse_fly",
+"overview": "sid_strength_machine_reverse_fly",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657833521201152",
+"name": "T1337",
+"key": "shoulder_press_machine",
+"overview": "sid_strength_shoulder_press_machine",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657854727602176",
+"name": "T1338",
+"key": "chest_press_machine",
+"overview": "sid_strength_chest_press_machine",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657870028423169",
+"name": "T1339",
+"key": "smith_machine_squat",
+"overview": "sid_strength_smith_machine_squat",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657888818905088",
+"name": "T1340",
+"key": "supine_pull_ups",
+"overview": "sid_strength_supine_pull_ups",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657908683128832",
+"name": "T1341",
+"key": "triceps_pushdown_machine",
+"overview": "sid_strength_triceps_pushdown_machine",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469657957806817280",
+"name": "T1342",
+"key": "lat_pulldowns",
+"overview": "sid_strength_lat_pulldowns",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658057933242369",
+"name": "T1381",
+"key": "smith_machine_reverse_kickbacks",
+"overview": "sid_strength_smith_machine_reverse_kickbacks",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658242885271552",
+"name": "T1382",
+"key": "smith_machine_shoulder_press",
+"overview": "sid_strength_smith_machine_shoulder_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658318047199232",
+"name": "T1343",
+"key": "bosu_ball_high_knee_lunge",
+"overview": "sid_strength_bosu_ball_high_knee_lunge",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658337642987520",
+"name": "T1344",
+"key": "bosu_ball_single_leg_deadlift",
+"overview": "sid_strength_bosu_ball_single_leg_deadlift",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658358849388544",
+"name": "T1345",
+"key": "bosu_ball_single_leg_hold",
+"overview": "sid_strength_bosu_ball_single_leg_hold",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469658434816622592",
+"name": "T1346",
+"key": "single_leg_curl",
+"overview": "sid_strength_single_leg_curl",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469658451728056320",
+"name": "T1347",
+"key": "exercise_ball_circles",
+"overview": "sid_strength_exercise_ball_circles",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469658468907925504",
+"name": "T1348",
+"key": "exercise_ball_buzzsaw_plank",
+"overview": "sid_strength_exercise_ball_buzzsaw_plank",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469658479913779200",
+"name": "T1349",
+"key": "exercise_ball_plank",
+"overview": "sid_strength_exercise_ball_plank",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664362139926528",
+"name": "T1350",
+"key": "single_arm_lat_pulldown",
+"overview": "sid_strength_single_arm_lat_pulldown",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664376635441152",
+"name": "T1351",
+"key": "behind_the_neck_pulldowns",
+"overview": "sid_strength_behind_the_neck_pulldowns",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664388983472128",
+"name": "T1352",
+"key": "face_pull",
+"overview": "sid_strength_face_pull",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664401331503104",
+"name": "T1353",
+"key": "cable_lateral_raise",
+"overview": "sid_strength_cable_lateral_raise",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664414753275904",
+"name": "T1354",
+"key": "cable_rotation",
+"overview": "sid_strength_cable_rotation",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664432470016000",
+"name": "T1355",
+"key": "kneeling_cable_woodchop",
+"overview": "sid_strength_kneeling_cable_woodchop",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664447233966080",
+"name": "T1356",
+"key": "cable_reverse_fly",
+"overview": "sid_strength_cable_reverse_fly",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664464145399808",
+"name": "T1357",
+"key": "cable_pull_through",
+"overview": "sid_strength_cable_pull_through",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664481325268993",
+"name": "T1358",
+"key": "straight_arm_pulldown",
+"overview": "sid_strength_straight_arm_pulldown",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664493136429057",
+"name": "T1359",
+"key": "kneeling_anti_rotational_press",
+"overview": "sid_strength_kneeling_anti_rotational_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664517295620096",
+"name": "T1360",
+"key": "hangboard_pull_ups",
+"overview": "sid_strength_hangboard_pull_ups",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664532328005632",
+"name": "T1361",
+"key": "rainbow_slam",
+"overview": "sid_strength_rainbow_slam",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664544676036608",
+"name": "T1362",
+"key": "med_ball_push_press",
+"overview": "sid_strength_med_ball_push_press",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664556218761216",
+"name": "T1363",
+"key": "twist_throw",
+"overview": "sid_strength_twist_throw",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664572324888576",
+"name": "T1364",
+"key": "russian_twist_med_ball_slam",
+"overview": "sid_strength_russian_twist_med_ball_slam",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664598899998720",
+"name": "T1365",
+"key": "nordic_hamstring_curl",
+"overview": "sid_strength_nordic_hamstring_curl",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469664609905852416",
+"name": "T1366",
+"key": "box_step_up_knee_drive",
+"overview": "sid_strength_box_step_up_knee_drive",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664622790754304",
+"name": "T1367",
+"key": "reverse_step_down",
+"overview": "sid_strength_reverse_step_down",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664640507494400",
+"name": "T1369",
+"key": "kneeling_ab_wheel_rollout",
+"overview": "sid_strength_kneeling_ab_wheel_rollout",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664689094311936",
+"name": "T1370",
+"key": "wrist_roller",
+"overview": "sid_strength_wrist_roller",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469664704932003841",
+"name": "T1371",
+"key": "hex_bar_deadlift",
+"overview": "sid_strength_hex_bar_deadlift",
+"targetType": 3,
+"targetValue": 6,
+"sets": 4
+},
+{
+"id": "469664716206292992",
+"name": "T1372",
+"key": "battle_rope_double_waves",
+"overview": "sid_strength_battle_rope_double_waves",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664747344805888",
+"name": "T1373",
+"key": "battle_rope_in_and_out_waves",
+"overview": "sid_strength_battle_rope_in_and_out_waves",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664761035014144",
+"name": "T1374",
+"key": "battle_rope_slams",
+"overview": "sid_strength_battle_rope_slams",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664775262093312",
+"name": "T1375",
+"key": "battle_rope_alternating_waves",
+"overview": "sid_strength_battle_rope_alternating_waves",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664793784139776",
+"name": "T1376",
+"key": "foot_rolling",
+"overview": "sid_strength_foot_rolling",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664813111492608",
+"name": "T1377",
+"key": "one_arm_bar_hangs",
+"overview": "sid_strength_one_arm_bar_hangs",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664827875442688",
+"name": "T1378",
+"key": "stick_warmup_1",
+"overview": "sid_strength_stick_warmup_1",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664842102521856",
+"name": "T1379",
+"key": "stick_warmup_2",
+"overview": "sid_strength_stick_warmup_2",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664854987423744",
+"name": "T1380",
+"key": "stick_warmup_3",
+"overview": "sid_strength_stick_warmup_3",
+"targetType": 3,
+"targetValue": 12,
+"sets": 4
+},
+{
+"id": "469664891494645760",
+"name": "T1368",
+"key": "copenhagen_plank",
+"overview": "sid_strength_copenhagen_plank",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664907869208576",
+"name": "T1383",
+"key": "foam_rolling_tibialis_anteriors",
+"overview": "sid_strength_foam_rolling_tibialis_anteriors",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664919948804096",
+"name": "T1384",
+"key": "foam_rolling_hips",
+"overview": "sid_strength_foam_rolling_hips",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664933639012352",
+"name": "T1385",
+"key": "foam_rolling_hamstrings",
+"overview": "sid_strength_foam_rolling_hamstrings",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664947060785152",
+"name": "T1386",
+"key": "foam_rolling_it_bands",
+"overview": "sid_strength_foam_rolling_it_bands",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664961287864320",
+"name": "T1387",
+"key": "foam_rolling_quads",
+"overview": "sid_strength_foam_rolling_quads",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664974709637120",
+"name": "T1388",
+"key": "foam_rolling_adductors",
+"overview": "sid_strength_foam_rolling_adductors",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664987057668096",
+"name": "T1389",
+"key": "foam_rolling_calves",
+"overview": "sid_strength_foam_rolling_calves",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469664998331957248",
+"name": "T1390",
+"key": "foam_rolling_chest",
+"overview": "sid_strength_foam_rolling_chest",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "469665012022165504",
+"name": "T1391",
+"key": "foam_rolling_upper_back",
+"overview": "sid_strength_foam_rolling_upper_back",
+"targetType": 2,
+"targetValue": 30,
+"sets": 4
+},
+{
+"id": "476760420131192832",
+"name": "T1393",
+"key": "skierg",
+"overview": "sid_strength_skierg",
+"targetType": 2,
+"targetValue": 60,
+"sets": 1
+},
+{
+"id": "476761244228042852",
+"name": "T1394",
+"key": "sledpush",
+"overview": "sid_strength_sledpush",
+"targetType": 2,
+"targetValue": 60,
+"sets": 1
+},
+{
+"id": "476761463271374848",
+"name": "T1395",
+"key": "sledpull",
+"overview": "sid_strength_sledpull",
+"targetType": 2,
+"targetValue": 60,
+"sets": 1
+},
+{
+"id": "476762713375293440",
+"name": "T1396",
+"key": "burpee",
+"overview": "sid_strength_burpee",
+"targetType": 2,
+"targetValue": 60,
+"sets": 1
+},
+{
+"id": "476762944229785600",
+"name": "T1397",
+"key": "wallballs",
+"overview": "sid_strength_wallballs",
+"targetType": 2,
+"targetValue": 60,
+"sets": 1
+}
+]

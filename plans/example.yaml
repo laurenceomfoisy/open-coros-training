@@ -1,0 +1,57 @@
+# Example Coros plan. Push with:  coros push plans/example.yaml
+# Dry-run first to inspect payloads:  coros push plans/example.yaml --dry-run --show 1
+#
+# Two workout forms:
+#   A) simple run  -> top-level `distance` or `duration` + `target`
+#   B) structured  -> warmup / repeat+work+recovery / cooldown
+#
+# Targets:  {pace: "5:50-6:20"}  (M:SS per km)  or  {hr: "145-152"} / {hr: "Z2"}
+
+plan:
+  name: "Training"          # must match an existing plan (see `coros plans`)
+
+workouts:
+  # A) easy run, pace target
+  - date: 2026-06-04
+    sport: run
+    name: "Easy Run 8k"
+    distance: 8km
+    target: {pace: "5:50-6:20"}
+
+  # A) long run
+  - date: 2026-06-07
+    sport: run
+    name: "Long Run 18k"
+    distance: 18km
+    target: {pace: "6:00-6:30"}
+
+  # B) tempo intervals: 10' warmup, 3x(8' tempo / 2' recovery), 10' cooldown
+  - date: 2026-06-06
+    sport: run
+    name: "Tempo 3x8min"
+    warmup:   {duration: 10min, target: {pace: "6:00-6:30"}}
+    repeat: 3
+    work:     {duration: 8min,  target: {pace: "5:00-5:10"}}
+    recovery: {duration: 2min,  target: {pace: "6:00-7:00"}}
+    cooldown: {duration: 10min, target: {pace: "6:00-6:30"}}
+
+  # A) HR-zone run (explicit bpm range)
+  - date: 2026-06-05
+    sport: run
+    name: "Aerobic 45min"
+    duration: 45min
+    target: {hr: "145-152"}
+
+  # Gym / strength session: a flat list of exercises (sets x reps, or a timed hold).
+  # `warmup`/`cooldown` default to 5min; set to `none` to omit. Names resolve against
+  # the strength catalog (run `coros exercises <term>` to search).
+  - date: 2026-06-05
+    sport: gym
+    name: "💪 Full Body"
+    warmup: 5min
+    exercises:
+      - {do: push_ups, sets: 3, reps: 15}
+      - {do: squats,   sets: 3, reps: 20}
+      - {do: sit_ups,  sets: 3, reps: 15}
+      - {do: plank,    sets: 3, hold: 45s}
+    cooldown: 5min

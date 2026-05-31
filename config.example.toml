@@ -1,0 +1,24 @@
+# Copy to config.toml (gitignored) and fill in. config.toml is never committed.
+
+[coros]
+email = "you@example.com"
+# Provide ONE of the following. password is MD5-hashed locally before sending;
+# it is never stored or transmitted in plaintext beyond the hash.
+password = "your-coros-password"
+# password_md5 = "32-char-md5-hex"   # alternative if you prefer not to store plaintext
+
+# Your numeric Coros user id. If you don't know it, run `coros login` first —
+# it prints the user_id the login response returns; paste it back here.
+user_id = ""
+
+# Name of the training plan workouts are pushed into. Run `coros plans` to see
+# existing plans; create one in the Coros web UI if you have none.
+plan_name = "Training"
+
+# Optional: override HR-zone bands (percent of threshold HR) used by 'Z2' targets.
+# [hr_zones]
+# 1 = [50, 72]
+# 2 = [72, 82]
+# 3 = [82, 87]
+# 4 = [87, 92]
+# 5 = [92, 100]
