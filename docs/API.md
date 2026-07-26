@@ -44,8 +44,20 @@ Auth headers on every call: `accessToken: <token>`, `YFHeader: {"userId": <id>}`
   in ms/km were stored verbatim (e.g. 350000–380000 = 5:50–6:20/km). `referExercise.intensityType:3`.
 - **Intervals**: a repeat group with `sets:3` stored correctly; the server relinked child
   `groupId` to the group's server-assigned id.
-- **HR targets are NOT exact**: a `145–152` bpm target came back as `153–161` — the server maps
-  HR to the account's own zones/threshold. `intensityType:2` is correct; the bpm is approximate.
+- **HR targets ARE exact — but only with `intensityCustom: 0`** (corrected 2026-07-26; the
+  earlier note here said HR was approximate, and that was our bug, not the server's).
+  `intensityType:2` with `intensityCustom` left at the template's value makes the server ignore
+  `intensityValue`/`intensityValueExtend` completely and substitute a zone band of its own —
+  which is why `145–152` came back as `153–161`. The giveaway: `145-152` bpm, `65%-89%`, and a
+  workout with **no target at all** all stored as the *same* `153–161`. With
+  `intensityCustom: 0`, bpm round-trips verbatim (verified: `100-144`, `145-151`, `110-155`,
+  `120-151`, `170-180`).
+- **`hrType` selects the unit the server echoes** next to the bpm: `1` = %max, `2` = %HR-reserve,
+  `3` = %threshold. With `intensityCustom: 0` the literal bpm survives under all three, so this
+  only affects the displayed percentages. Reading the echoed percentages back is a handy way to
+  recover the account's configured Max / resting / threshold HR without scraping the profile.
+- **`intensityCustom: 1` forces zone-based**: input is ignored entirely and the server writes a
+  fixed zone band (observed Z1 for every input we tried).
 - The server recomputes `distance`/`trainingLoad` from the time targets + pace; our submitted
   estimates are advisory.
 

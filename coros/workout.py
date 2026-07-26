@@ -118,6 +118,15 @@ def _apply_target(ex: dict, target: dict) -> None:
     elif target.get("intensityType") == 2:  # HR
         ex["intensityMultiplier"] = 0
         ex["intensityDisplayUnit"] = 0
+        # intensityCustom MUST be 0, or the server ignores intensityValue/Extend entirely and
+        # substitutes a zone band of its own. Confirmed live 2026-07-26: with the template's
+        # value left in place, "145-151", "65%-89%" and even a workout with no target at all
+        # all came back as the same 153-161 bpm — which is what made HR targets look like they
+        # were being discarded server-side. With intensityCustom=0 the bpm round-trips exactly.
+        ex["intensityCustom"] = 0
+        # hrType (left as the template's 3) selects the unit the server echoes alongside the
+        # bpm: 1 = %max, 2 = %HR-reserve, 3 = %threshold. With intensityCustom=0 the literal
+        # bpm round-trips under any of them, so it only affects the displayed percentages.
 
 
 def _clone_role(template: dict, role: str, ex_id: int, *, group_id="" ) -> dict:
